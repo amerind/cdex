@@ -1,0 +1,9 @@
+{
+  "name": "ChangeMCT",
+  "short_name": "ChangeMCT",
+  "start_url": "/onboarding",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": []
+}
